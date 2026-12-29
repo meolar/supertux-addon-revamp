@@ -29,4 +29,4 @@ Here is how to play or edit these levels in SuperTux. Do not have SuperTux runni
 - Open SuperTux. Your levels should appear.
 
 
-**DISCLAIMER:** This is not developed by SuperTux! If you want the official SuperTux, see [here](https://github.com/SuperTux/).
+**DISCLAIMER:** This is not developed by SuperTux! If you want the official SuperTux source code, see [here](https://github.com/SuperTux/).
