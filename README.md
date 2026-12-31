@@ -4,10 +4,6 @@ A repository of the old SuperTux addons, so that they can be revamped for later 
 
 I would like to have a few developers to help me on this project, so if you can help develop this, I would appreciate it!
 
-Current Developers:
-
-- [@meolar](https://github.com/meolar)
-
 ## Contributing
 
 Please see [CONTRIBUTING.md](https://github.com/meolar/supertux-addon-revamp/blob/master/CONTRIBUTING.md).
