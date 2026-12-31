@@ -24,5 +24,6 @@ Here is how to play or edit these levels in SuperTux. Do not have SuperTux runni
   - **NOTE:** Do not copy the directory containing these folders, just copy the folders. Don't copy `README.md` or `CONTRIBUTING.md` either!
 - Open SuperTux. Your levels should appear.
 
+---
 
 **DISCLAIMER:** This is not developed by SuperTux! If you want the official SuperTux source code, see [here](https://github.com/SuperTux/).
